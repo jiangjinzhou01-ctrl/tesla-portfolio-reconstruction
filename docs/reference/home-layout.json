@@ -1,0 +1,451 @@
+{
+  "source": "https://www.tesla.com/",
+  "observedUtc": "2026-12-02",
+  "units": "CSS px; box = x, y, width, height measured via getBoundingClientRect and rounded to nearest pixel",
+  "viewports": {
+    "390x844": {
+      "title": {
+        "box": [
+          24,
+          64,
+          342,
+          72
+        ],
+        "size": "28px",
+        "line": "36px",
+        "weight": "500",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "sub": {
+        "box": [
+          134,
+          140,
+          121,
+          20
+        ],
+        "size": "17px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "cta": {
+        "box": [
+          24,
+          176,
+          167,
+          40
+        ],
+        "size": "14px",
+        "line": "16.8px",
+        "weight": "500",
+        "trans": "border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s"
+      },
+      "video": {
+        "box": [
+          0,
+          0,
+          390,
+          692
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      },
+      "header": {
+        "box": [
+          0,
+          0,
+          390,
+          56
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "background-color 0.33s, box-shadow 0.33s"
+      },
+      "dots": {
+        "box": [
+          169,
+          664,
+          52,
+          12
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      }
+    },
+    "768x1024": {
+      "title": {
+        "box": [
+          205,
+          144,
+          357,
+          36
+        ],
+        "size": "28px",
+        "line": "36px",
+        "weight": "500",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "sub": {
+        "box": [
+          319,
+          188,
+          130,
+          28
+        ],
+        "size": "20px",
+        "line": "28px",
+        "weight": "400",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "cta": {
+        "box": [
+          216,
+          240,
+          164,
+          40
+        ],
+        "size": "14px",
+        "line": "16.8px",
+        "weight": "500",
+        "trans": "border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s"
+      },
+      "video": {
+        "box": [
+          0,
+          56,
+          768,
+          759
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      },
+      "header": {
+        "box": [
+          0,
+          0,
+          768,
+          56
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "background-color 0.33s, box-shadow 0.33s"
+      },
+      "dots": {
+        "box": [
+          358,
+          779,
+          52,
+          12
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      }
+    },
+    "1280x800": {
+      "title": {
+        "box": [
+          334,
+          104,
+          612,
+          56
+        ],
+        "size": "48px",
+        "line": "56px",
+        "weight": "500",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "sub": {
+        "box": [
+          575,
+          164,
+          130,
+          28
+        ],
+        "size": "20px",
+        "line": "28px",
+        "weight": "400",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "cta": {
+        "box": [
+          436,
+          216,
+          200,
+          40
+        ],
+        "size": "14px",
+        "line": "16.8px",
+        "weight": "500",
+        "trans": "border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s"
+      },
+      "video": {
+        "box": [
+          0,
+          56,
+          1280,
+          580
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      },
+      "header": {
+        "box": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "background-color 0.33s, box-shadow 0.33s"
+      },
+      "dots": {
+        "box": [
+          614,
+          608,
+          52,
+          12
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      }
+    },
+    "1440x900": {
+      "title": {
+        "box": [
+          414,
+          104,
+          612,
+          56
+        ],
+        "size": "48px",
+        "line": "56px",
+        "weight": "500",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "sub": {
+        "box": [
+          655,
+          164,
+          130,
+          28
+        ],
+        "size": "20px",
+        "line": "28px",
+        "weight": "400",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "cta": {
+        "box": [
+          516,
+          216,
+          200,
+          40
+        ],
+        "size": "14px",
+        "line": "16.8px",
+        "weight": "500",
+        "trans": "border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s"
+      },
+      "video": {
+        "box": [
+          0,
+          56,
+          1440,
+          660
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      },
+      "header": {
+        "box": [
+          0,
+          0,
+          1440,
+          56
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "background-color 0.33s, box-shadow 0.33s"
+      },
+      "dots": {
+        "box": [
+          694,
+          688,
+          52,
+          12
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      }
+    },
+    "1920x1080": {
+      "title": {
+        "box": [
+          654,
+          104,
+          612,
+          56
+        ],
+        "size": "48px",
+        "line": "56px",
+        "weight": "500",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "sub": {
+        "box": [
+          895,
+          164,
+          130,
+          28
+        ],
+        "size": "20px",
+        "line": "28px",
+        "weight": "400",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "cta": {
+        "box": [
+          756,
+          216,
+          200,
+          40
+        ],
+        "size": "14px",
+        "line": "16.8px",
+        "weight": "500",
+        "trans": "border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s"
+      },
+      "video": {
+        "box": [
+          0,
+          56,
+          1920,
+          804
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      },
+      "header": {
+        "box": [
+          0,
+          0,
+          1920,
+          56
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "background-color 0.33s, box-shadow 0.33s"
+      },
+      "dots": {
+        "box": [
+          934,
+          832,
+          52,
+          12
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      }
+    },
+    "2560x1440": {
+      "title": {
+        "box": [
+          974,
+          104,
+          612,
+          56
+        ],
+        "size": "48px",
+        "line": "56px",
+        "weight": "500",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "sub": {
+        "box": [
+          1215,
+          164,
+          130,
+          28
+        ],
+        "size": "20px",
+        "line": "28px",
+        "weight": "400",
+        "trans": "font 0.33s, color 0.33s, opacity 0.33s, padding 0.33s"
+      },
+      "cta": {
+        "box": [
+          1076,
+          216,
+          200,
+          40
+        ],
+        "size": "14px",
+        "line": "16.8px",
+        "weight": "500",
+        "trans": "border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s"
+      },
+      "video": {
+        "box": [
+          0,
+          56,
+          2560,
+          1092
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      },
+      "header": {
+        "box": [
+          0,
+          0,
+          2560,
+          56
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "background-color 0.33s, box-shadow 0.33s"
+      },
+      "dots": {
+        "box": [
+          1254,
+          1120,
+          52,
+          12
+        ],
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "trans": "all"
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+TESLA PORTFOLIO RECONSTRUCTION · IMAGE CREDITS
+
+The following photographs are redistributed under the photographer’s linked
+Creative Commons license or public domain dedication. Each was converted to
+WebP and, when necessary, resized and EXIF orientation applied. Responsive
+layouts crop the display. Adaptations of share-alike photographs carry the
+same license as their originals. Tesla and its product names are trademarks
+of their respective owner. No photographer affiliation or endorsement is implied.
+
+
+model-s.webp
+Tesla Model S electric car at Berkeley, San Francisco Bay Area — Mario Duran-Ortiz
+https://www.flickr.com/photos/30998987@N03/17077642030/
+Downloaded image: https://live.staticflickr.com/7625/17077642030_bf8bf84444_k.jpg
+CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+
+model-x.webp
+Tesla Model X 75D — Pål-Kristian Hamre
+https://www.flickr.com/photos/pkhamre/29967937047/
+Downloaded image: https://live.staticflickr.com/1950/29967937047_af2bb9a7d3_k.jpg
+CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+
+roadster.webp
+The Wicked-Fast Next Gen Roadster — Steve Jurvetson
+https://www.flickr.com/photos/jurvetson/50376740938/
+Downloaded image: https://live.staticflickr.com/65535/50376740938_89ff205609_k.jpg
+CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+
+cybertruck-detail.webp
+Cybertruck — Kev Cook
+https://www.flickr.com/photos/infinity-and-beyond/54382220222/
+Downloaded image: https://live.staticflickr.com/65535/54382220222_674a48a710_o.jpg
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+cabin.webp
+The Model 3 Interior.... on Mars — Steve Jurvetson
+https://www.flickr.com/photos/jurvetson/35418230094/
+Downloaded image: https://live.staticflickr.com/4301/35418230094_b11008c5d7_k.jpg
+CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+
+model3-detail.webp
+Tesla model 3 - Voys — Mark Vletter
+https://www.flickr.com/photos/vletter/49868206207/
+Downloaded image: https://live.staticflickr.com/65535/49868206207_85432143c1_k.jpg
+CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+
+powerwall-detail.webp
+Tesla Powerwall, Berkeley CA — Ben Paulos
+https://www.flickr.com/photos/benpaulos/52374124832/
+Downloaded image: https://live.staticflickr.com/65535/52374124832_8be39b43f7_k.jpg
+CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+
+charging-detail.webp
+Tesla Supercharger — Open Grid Scheduler / Grid Engine
+https://www.flickr.com/photos/opengridscheduler/29226474188/
+Downloaded image: https://live.staticflickr.com/925/29226474188_0e39a3fab5_k.jpg
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+modely-detail.webp
+Tesla Model Y Juniper — Alexandre Prevot
+https://www.flickr.com/photos/alexprevot/55071545452/
+Downloaded image: https://live.staticflickr.com/65535/55071545452_ee86006ad9_k.jpg
+CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+
+solar-detail.webp
+Solar Roof — Michael Coghlan
+https://www.flickr.com/photos/mikecogh/14905069722/
+Downloaded image: https://live.staticflickr.com/3847/14905069722_0e453b2d95_o.jpg
+CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+
+model-x-road.webp
+Tesla Model X 75D — Pål-Kristian Hamre
+https://www.flickr.com/photos/pkhamre/29967937387/
+Downloaded image: https://live.staticflickr.com/1951/29967937387_9d33cf79e5_k.jpg
+CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+
+roadster-lineup.webp
+Tesla ASM Lineup of Vehicles — Steve Jurvetson
+https://www.flickr.com/photos/jurvetson/50372245433/
+Downloaded image: https://live.staticflickr.com/65535/50372245433_4524fe5520_k.jpg
+CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+
+PROJECT-GENERATED VISUALS
+fsd-hero.webp, fsd-bridge.webp, fsd-mobile.webp, model-3.webp, model-y.webp, model-3-mobile.webp, model-y-mobile.webp, model-yl.webp, cybertruck.webp, charging.webp, powerwall.webp, megapack.webp, energy-house.webp
+These are original ImageGen-produced illustrations for the educational portfolio.
+OpenAI Terms of Use: https://openai.com/policies/terms-of-use/
+The silent FSD film and its mobile edition animate the project’s generated stills.
+These illustrative product views do not document a real drive.
+Configurable paint and interior images in /config/ are also project-generated.
