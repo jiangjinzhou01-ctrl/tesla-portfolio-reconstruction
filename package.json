@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "tsc --noEmit && vite build && node scripts/publish-root.mjs",
+    "build": "tsc --noEmit && GITHUB_PAGES=1 vite build && node scripts/publish-root.mjs",
     "preview": "vite preview --host 0.0.0.0",
     "test": "playwright test",
     "predev": "cp index.src.html index.html"
