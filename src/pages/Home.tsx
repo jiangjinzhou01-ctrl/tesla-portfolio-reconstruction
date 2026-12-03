@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { Action, Icon, Photo, usePanel } from '../shared'
 import { Showcase,type Slide } from '../components/Showcase'
 const slides:Slide[]=[
- {title:'Full Self-Driving (Supervised)',sub:'Introducing v15',image:'fsd-bridge',mobile:'fsd-mobile',video:'fsd-film',primary:'Schedule Demo',url:'demo',secondary:'Learn More',to:'/fsd'},
+ {title:'Full Self-Driving (Supervised)',sub:'Introducing v15',image:'fsd-bridge',mobile:'fsd-mobile',video:'fsd-drive',primary:'Schedule Demo',url:'demo',secondary:'Learn More',to:'/fsd'},
  {title:'Model Y',sub:'2.99% APR Available',image:'model-y',mobile:'model-y-mobile',primary:'Order Now',url:'/design/modely',secondary:'Learn More',to:'/modely'},
  {title:'Model 3',sub:'1.99% APR Available',image:'model-3',mobile:'model-3-mobile',primary:'Order Now',url:'/design/model3',secondary:'Learn More',to:'/model3'},
 ]
