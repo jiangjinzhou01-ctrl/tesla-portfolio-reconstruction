@@ -36,3 +36,7 @@ Exterior paint, wheels, cabin and camera angle select separate generated images.
 ## Differences
 
 Vehicle renders in the configurator are generated product illustrations rather than Tesla CAD renders. Tesla's actual cinematography, proprietary Universal Sans, real-time inventory, account services, order flow and design compositor are not redistributed or connected. Pages, layout and interactions reflect the verified US site captured on the research date.
+
+## Deployment status
+
+Source is pushed to the public repository. GitHub Actions successfully builds the static site. To finish publishing, enable GitHub Pages once under **Settings → Pages → Build and deployment → GitHub Actions**. The current GitHub integration does not have permission to enable that repository setting, so the deployment job cannot create a Pages deployment yet.

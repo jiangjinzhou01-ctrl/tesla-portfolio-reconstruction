@@ -19,3 +19,4 @@
 @media(min-width:1920px){.home-showcase{height:min(80vh,calc(100svh - 184px));min-height:670px}.hero-copy{top:42px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @media(max-width:600px){.header.home-header{background:transparent;color:white}.header.home-header.open{background:#fff;color:#171a20}.home-header .nav-row{background:transparent}.home-header.open .nav-row{background:#fff}}
+.credits-page{padding:100px 24px 60px;max-width:900px;margin:auto;min-height:80vh}.credits-page h1{font-size:34px;font-weight:500}.credits-page p{color:#555}.credits-page iframe{width:100%;height:900px;border:1px solid #ddd;background:white}
